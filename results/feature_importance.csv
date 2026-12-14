@@ -1,0 +1,14 @@
+əlamət,logreg əmsalı,random_forest vacibliyi
+bm25_rel,0.2531,0.1883
+bm25_rank,-0.8540,0.1764
+cos,0.6861,0.1113
+cos_rank,-0.8426,0.1065
+cos_gap,-0.4518,0.0947
+word_overlap,-0.2151,0.0791
+chunk_rank,-0.8408,0.0656
+doc_pos,-0.0646,0.0466
+log_len,-0.1628,0.0437
+title_overlap,-0.6277,0.0428
+bigram_overlap,0.1516,0.0346
+num_match,-0.3058,0.0052
+has_digit,0.5088,0.0052

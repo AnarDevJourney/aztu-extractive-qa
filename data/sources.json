@@ -1,0 +1,105 @@
+{
+ "_izah": "Korpusa daxil edilən açıq sənədlər. 'edu_page' - edu.gov.az səhifəsi (oradan e-qanun linki və ya PDF tapılır), 'eqanun_id' - birbaşa e-qanun.az ID, 'pdf' - birbaşa PDF linki. AZTU-nun öz sənədlərini data/raw/manual/ qovluğuna PDF/TXT kimi əl ilə əlavə etmək olar. Qeyd: e-qanun.az HTML fayllarının avtomatik yüklənməsi bloklandığı üçün (403) eyni sənədlərin edu.gov.az və universitet saytlarındakı açıq PDF nüsxələri istifadə olunur.",
+ "sources": [
+  {
+   "id": "tehsil_qanunu",
+   "edu_page": "https://edu.gov.az/az/qanunlar_379/tehsil-haqqinda-azerbaycan-respublikasinin-qanunu",
+   "title": "“Təhsil haqqında” Azərbaycan Respublikasının Qanunu"
+  },
+  {
+   "id": "kredit_sistemi",
+   "pdf": "https://mdu.edu.az/wp-content/uploads/2025/01/Ali-təhsil-muəssisələrinin-bakalavriat-və-magistratura-səviyyələrində-tədrisin-təskili-348.pdf",
+   "title": "Ali təhsil müəssisələrinin bakalavriat və magistratura səviyyələrində kredit sistemi ilə tədrisin təşkili Qaydaları (NK qərarı №348)"
+  },
+  {
+   "id": "kocurulme_berpa",
+   "edu_page": "https://edu.gov.az/az/ali-tehsildoc/ali-tehsil-muessiselerinin-bakalavriat-ve-magistratura-seviyyelerinde-tibb-tehsilinin-esas-tibb-tehsili-uzre-tehsilalanlarin-kocurulmesi-xaric-edilmes",
+   "title": "Təhsilalanların köçürülməsi, xaric edilməsi, bərpa olunması və akademik məzuniyyət götürülməsinə dair Qaydalar"
+  },
+  {
+   "id": "magistratura_qebul",
+   "edu_page": "https://edu.gov.az/az/printpage/18319",
+   "title": "Ali təhsil müəssisələrinin magistraturalarına qəbul Qaydaları"
+  },
+  {
+   "id": "teqaud_qaydasi",
+   "pdf": "https://admiu.edu.az/wp-content/uploads/2025/09/961-Doktorantlara-ali-təhsil-orta-ixtisas-və-pesə-təhsili-muəssisələrində-təhsil-alan-tələbələrə-təqaudlərin-verilməsi-haqqinda-1.pdf",
+   "title": "Doktorantlara, ali, orta ixtisas və peşə təhsili tələbələrinə təqaüdlərin verilməsi Qaydası (NK qərarı)"
+  },
+  {
+   "id": "teqaud_tekmillesdirme",
+   "edu_page": "https://edu.gov.az/az/ali-tehsildoc/ali-tehsil-muessiselerinde-teqaud-sisteminin-tekmillesdirilmesi-ile-bagli-elave-tedbirler-barede-azerbaycan-respublikasi-prezidentinin-serencami",
+   "title": "Ali təhsil müəssisələrində təqaüd sisteminin təkmilləşdirilməsi"
+  },
+  {
+   "id": "dovlet_standarti",
+   "edu_page": "https://edu.gov.az/az/printpage/13660",
+   "title": "Ali təhsil pilləsinin dövlət standartı və proqramı"
+  },
+  {
+   "id": "kitabxana_esasname",
+   "edu_page": "https://edu.gov.az/az/printpage/14504",
+   "title": "Ali təhsil müəssisəsinin kitabxanasının Nümunəvi Əsasnaməsi"
+  },
+  {
+   "id": "elillik_tehsil_haqqi",
+   "edu_page": "https://edu.gov.az/az/ali-tehsildoc/i-ve-ii-derece-elilliyi-olan-sexslerin-habele-saglamliq-imkanlari-mehdud-18-yasinadek-usaqlarin-tehsil-haqqi-xerclerinin-odenilmesi-haqqinda-azerbayca_18304",
+   "title": "I və II dərəcə əlilliyi olan şəxslərin təhsil haqqı"
+  },
+  {
+   "id": "akkreditasiya_qebul",
+   "pdf": "https://admiu.edu.az/wp-content/uploads/2025/09/228-Beynəlxalq-səviyyədə-akkreditasiya-olunan-təhsil-proqramlari-uzrə-təhsil-almis-abituriyentlərin-ali-təhsil-muəssisələrinə-musabiqədənkənar-qəbulu-Sərtlərinin-təsdiq-edilməsi-haqqinda-1.pdf",
+   "title": "Beynəlxalq akkreditasiyalı proqramlar üzrə təhsil almış abituriyentlərin müsabiqədənkənar qəbulu Şərtləri (NK qərarı №228)"
+  },
+  {
+   "id": "ali_mekt_orta_ixtisas",
+   "edu_page": "https://edu.gov.az/az/ali-tehsildoc/ali-tehsil-muessiselerinde-orta-ixtisas-tehsilinin-teskili-qaydasinin-tesdiq-edilmesi-haqqinda-qerar",
+   "title": "Ali təhsil müəssisələrində orta ixtisas təhsilinin təşkili Qaydası"
+  },
+  {
+   "id": "ferman_salmanov_teqaud",
+   "edu_page": "https://edu.gov.az/az/ali-tehsildoc/ferman-salmanov-adina-teqaudun-verilmesi-qaydasinin-tesdiq-edilmesi-haqqinda-qerar",
+   "title": "“Fərman Salmanov adına təqaüd”ün verilməsi Qaydası"
+  },
+  {
+   "id": "tecrube_qaydasi",
+   "pdf": "https://edu.gov.az/uploads/NK/2023/NK-qerar-No489.pdf",
+   "title": "Ali və orta ixtisas təhsili müəssisələri tələbələrinin ixtisas üzrə təcrübə keçmə Qaydası (NK qərarı №489)"
+  },
+  {
+   "id": "xarici_kvalifikasiya",
+   "pdf": "https://edu.gov.az/uploads/NK/2023/NK-qerar-No34.pdf",
+   "title": "Xarici dövlətlərin ali təhsilə aid kvalifikasiyalarının tanınması Qaydaları (NK qərarı №34)"
+  },
+  {
+   "id": "prezident_teqaudu_2026",
+   "edu_page": "https://edu.gov.az/az/ali-tehsildoc/20262027-ci-tedris-ilinde-azerbaycan-respublikasinin-ali-tehsil-muessiselerine-daxil-olmus-telebelere-prezident-teqaudunun-verilmesi-haqqinda-azerbayc",
+   "title": "2026–2027-ci tədris ilində ali təhsil müəssisələrinə daxil olmuş tələbələrə Prezident təqaüdünün verilməsi haqqında Sərəncam"
+  },
+  {
+   "id": "prezident_teqaudu_mebleg",
+   "edu_page": "https://edu.gov.az/az/ali-tehsildoc/azerbaycan-respublikasinin-ali-mekteb-telebeleri-ucun-prezident-teqaudunun-mebleginin-artirilmasi-ve-azerbaycan-respublikasinin-ali-mekteb-telebeleri-",
+   "title": "Ali məktəb tələbələri üçün Prezident təqaüdünün məbləğinin artırılması haqqında"
+  },
+  {
+   "id": "imtahan_sessiyasi_2025",
+   "edu_page": "https://edu.gov.az/az/ali-tehsildoc/ali-ve-orta-ixtisas-tehsili-muessiselerinde-20242025-ci-tedris-ilinin-yaz-semestrinin-imtahan-sessiyasinin-teskili-ve-kecirilmesi-barede-azerbaycan-re",
+   "title": "2024/2025-ci tədris ilinin yaz semestrinin imtahan sessiyasının təşkili barədə nazirin əmri"
+  },
+  {
+   "id": "ixtisaslar_tesnifati",
+   "pdf": "https://edu.gov.az/uploads/NK/2024/NK-Qerar-No503.pdf",
+   "title": "Ali təhsilin bakalavriat, magistratura və rezidentura səviyyələri üzrə ixtisasların təsnifatı (NK qərarı №503)"
+  },
+  {
+   "id": "dovlet_proqrami_xaricde_tehsil",
+   "pdf": "https://edu.gov.az/uploads/NK/2025/NK-Qerar-No58.pdf",
+   "title": "Gənclərin xarici ölkələrin nüfuzlu ali təhsil müəssisələrində təhsil almalarına dair Dövlət Proqramı ilə bağlı NK qərarı №58"
+  },
+  {
+   "id": "aztu_xususi_texnika_fakultesi",
+   "edu_page": "https://edu.gov.az/az/printpage/18354",
+   "title": "AzTU-da Xüsusi texnika və texnologiya fakültəsinin yaradılması"
+  }
+ ]
+}

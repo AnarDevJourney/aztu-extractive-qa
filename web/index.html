@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AzTU Sənəd Köməkçisi</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">Az</span>
+      <div>
+        <h1>AzTU Sənəd Köməkçisi</h1>
+        <p>Normativ sənədlərə əsaslanan sual-cavab sistemi</p>
+      </div>
+    </div>
+    <div class="model-badge" id="modelBadge">Model yüklənir…</div>
+  </header>
+
+  <main class="layout">
+    <section class="main-col">
+      <form id="askForm" class="ask-card">
+        <label for="question" class="sr-only">Sual</label>
+        <textarea id="question" rows="2" maxlength="500"
+                  placeholder="Sualınızı yazın, məs.: Akademik məzuniyyət hansı hallarda verilir?"></textarea>
+        <div class="ask-row">
+          <span class="hint">Enter: göndər · Shift+Enter: yeni sətir</span>
+          <button type="submit" id="askBtn">Soruş</button>
+        </div>
+      </form>
+
+      <div class="examples">
+        <span class="examples-label">Nümunə suallar:</span>
+        <div id="examples" class="chips"></div>
+      </div>
+
+      <div id="result" class="result" hidden></div>
+
+      <div id="empty" class="empty">
+        <h2>Necə işləyir?</h2>
+        <ol>
+          <li><b>Axtarış:</b> sual üzrə sənədlərdən ən uyğun 5 parça tapılır (BM25 + e5 embedding).</li>
+          <li><b>Seçim:</b> öyrədilmiş classifier parçalardakı hər cümləyə “cavabdır” ehtimalı verir.</li>
+          <li><b>Cavab:</b> ən yaxşı cümlə mənbəsi ilə göstərilir. Ehtimal həddən aşağıdırsa, sistem
+            “cavab tapılmadı” deyir.</li>
+        </ol>
+        <p class="muted">Cavab həmişə sənəddən olduğu kimi götürülür, yeni mətn yaradılmır.</p>
+      </div>
+    </section>
+
+    <aside class="side-col">
+      <div class="panel">
+        <div class="panel-head">
+          <h3>Son suallar</h3>
+          <button class="link-btn" id="clearHistory" type="button">Təmizlə</button>
+        </div>
+        <ul id="history" class="history"><li class="muted">Hələ sual verilməyib.</li></ul>
+      </div>
+      <div class="panel">
+        <h3>Sənədlər <span id="docCount" class="count"></span></h3>
+        <ul id="docs" class="docs"></ul>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+torch
+sentence-transformers
+rank-bm25
+scikit-learn
+numpy
+pandas
+matplotlib
+pypdf
+beautifulsoup4
+requests
+python-docx
+flask
